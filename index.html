@@ -240,13 +240,13 @@
           <div class="font-mono-clock text-[9px] uppercase tracking-[0.22em] t-saffron font-bold">Sri Shirdi Sai Premsamaj · Est. 1986</div>
         </div>
       </button>
-
-      <!-- 7-Page Instant Navigation with Gliding Pill -->
+      <!-- 8-Page Instant Navigation with Gliding Pill -->
       <nav id="primary-nav" aria-label="Primary Navigation" class="hidden xl:flex items-center gap-0.5">
         <span id="nav-pill" aria-hidden="true"></span>
         <button type="button" data-page="home" class="nav-tab is-active">Sanctum</button>
         <button type="button" data-page="aarti" class="nav-tab">Aarti &amp; Timings</button>
         <button type="button" data-page="sevas" class="nav-tab">Sevas &amp; Poojas</button>
+        <button type="button" data-page="media" class="nav-tab">Media &amp; Articles</button>
         <button type="button" data-page="festivals" class="nav-tab">Festivals</button>
         <button type="button" data-page="annadanam" class="nav-tab">Annadanam &amp; Charity</button>
         <button type="button" data-page="heritage" class="nav-tab">Heritage</button>
@@ -439,6 +439,73 @@
         </div>
       </div>
     </section>
+
+    <!-- Featured Live Darshan Videos & Temple Chronicles Preview Strip -->
+    <section class="py-14 lg:py-18 t-border-b">
+      <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-10 space-y-8">
+        <div class="flex flex-wrap items-end justify-between gap-4">
+          <div>
+            <p class="font-mono-clock text-[11px] uppercase tracking-[0.22em] t-saffron font-bold">Authentic Darshan &amp; Chronicles</p>
+            <h2 class="font-temple font-bold text-3xl sm:text-4xl t-fg mt-1">Watch Mandir Aartis &amp; Read Temple Stories</h2>
+          </div>
+          <button type="button" data-page="media" class="px-5 py-2.5 rounded-full t-bg-maroon text-xs font-bold uppercase tracking-wider hover:opacity-90">
+            Open Full Media Library &rarr;
+          </button>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-6">
+          <!-- Featured Real Video 1: Bhakthi TV Guru Purnima -->
+          <article data-play-vid="cYVSFi5SYww" data-vid-title="Guru Purnima Special | Sai Baba Abhishekam, Aarti & Divine Darshan | Panjagutta | Bhakthi TV"
+                   class="play-video-card hover-elevate cursor-pointer rounded-3xl overflow-hidden t-card t-border group">
+            <div class="relative overflow-hidden bg-[#13090C]">
+              <img src="https://img.youtube.com/vi/cYVSFi5SYww/hqdefault.jpg" alt="Guru Purnima Abhishekam and Darshan at Panjagutta Sai Baba Temple"
+                   class="w-full aspect-video object-cover transition duration-500 group-hover:scale-105 opacity-90" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent flex items-center justify-center">
+                <span class="w-14 h-14 rounded-full bg-[#F2B950] text-[#13090C] flex items-center justify-center text-xl shadow-2xl transition-transform group-hover:scale-110">&#9654;</span>
+              </div>
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/75 text-[#F2B950] font-mono-clock text-[10px] font-bold">BHAKTHI TV · 16K+ VIEWS</span>
+            </div>
+            <div class="p-5 space-y-1.5">
+              <h3 class="font-temple font-bold text-lg t-fg leading-snug">Guru Purnima Abhishekam &amp; Divine Darshan</h3>
+              <p class="text-xs t-muted">Sacred Abhishekam, Aarti &amp; festive darshan recorded inside Panjagutta Sai Baba Mandir.</p>
+            </div>
+          </article>
+
+          <!-- Featured Real Video 2: Official Night Aarti -->
+          <article data-play-vid="1Hd6OTUh0UY" data-vid-title="Panjagutta Sai Baba Temple Night Aarti (Official Temple Channel)"
+                   class="play-video-card hover-elevate cursor-pointer rounded-3xl overflow-hidden t-card t-border group">
+            <div class="relative overflow-hidden bg-[#13090C]">
+              <img src="https://img.youtube.com/vi/1Hd6OTUh0UY/hqdefault.jpg" alt="Panjagutta Sai Baba Temple Night Aarti"
+                   class="w-full aspect-video object-cover transition duration-500 group-hover:scale-105 opacity-90" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent flex items-center justify-center">
+                <span class="w-14 h-14 rounded-full bg-[#F2B950] text-[#13090C] flex items-center justify-center text-xl shadow-2xl transition-transform group-hover:scale-110">&#9654;</span>
+              </div>
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/75 text-[#F2B950] font-mono-clock text-[10px] font-bold">OFFICIAL MANDIR CHANNEL</span>
+            </div>
+            <div class="p-5 space-y-1.5">
+              <h3 class="font-temple font-bold text-lg t-fg leading-snug">Evening &amp; Shej Aarti Live Glimpse</h3>
+              <p class="text-xs t-muted">Experience the serene lamp-lit night Aarti at Dwarakapuri Colony, Punjagutta.</p>
+            </div>
+          </article>
+
+          <!-- Featured Real Article Card -->
+          <article data-read-article="manavaseva"
+                   class="read-article-card hover-elevate cursor-pointer rounded-3xl overflow-hidden t-card t-border group flex flex-col justify-between">
+            <div class="relative overflow-hidden bg-[#13090C]">
+              <img src="https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1418,h=640,fit=crop/mp8qkPLD0qhGZEW5/image1-AVL1kB75qRtoxrj7.jpg" alt="Sri Shirdi Sai Premsamaj 350-Bed Charitable Hospital"
+                   onerror="this.onerror=null;this.src='https://img.youtube.com/vi/heQiw_jGXIE/hqdefault.jpg';"
+                   class="w-full aspect-video object-cover transition duration-500 group-hover:scale-105" />
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-[#5C1722]/90 text-[#F2B950] font-mono-clock text-[10px] font-bold">FEATURED ARTICLE</span>
+            </div>
+            <div class="p-5 space-y-2">
+              <h3 class="font-temple font-bold text-lg t-fg leading-snug">Manavaseva is Madhavaseva: 250+ Free Outpatients Daily</h3>
+              <p class="text-xs t-muted">How Sri Shirdi Sai Premsamaj expanded from Panjagutta's temple dispensary to a 14.5-acre, 350-bed charitable hospital.</p>
+              <span class="inline-block text-xs font-bold t-saffron pt-1">Read Full Chronicle &rarr;</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- ========================================================================
@@ -496,6 +563,56 @@
       </div>
 
       <div id="sevas-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- ========================================================================
+       PAGE 3B: MEDIA, VIDEOS, PHOTO GALLERY & TEMPLE ARTICLES
+       ======================================================================== -->
+  <section id="page-media" data-page-view="media" class="page-view min-h-[82vh] py-12 lg:py-16">
+    <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-10 space-y-14">
+      <!-- Header -->
+      <div class="flex flex-wrap items-end justify-between gap-4 pb-6 t-border-b">
+        <div>
+          <p class="font-mono-clock text-[11px] uppercase tracking-[0.22em] t-saffron font-bold">Verified Mandir Media Archive</p>
+          <h2 class="font-temple font-bold text-3xl sm:text-5xl t-fg mt-1">Videos, Photos &amp; Temple Chronicles</h2>
+        </div>
+        <div class="inline-flex flex-wrap p-1 rounded-full t-border t-soft text-xs font-bold gap-1">
+          <button type="button" data-vcat="All" class="vid-filter-btn px-3.5 py-1.5 rounded-full bg-[#5C1722] text-white">All Videos (7)</button>
+          <button type="button" data-vcat="Aarti" class="vid-filter-btn px-3.5 py-1.5 rounded-full t-muted hover:t-fg">Aarti &amp; Darshan</button>
+          <button type="button" data-vcat="Feature" class="vid-filter-btn px-3.5 py-1.5 rounded-full t-muted hover:t-fg">History &amp; Features</button>
+        </div>
+      </div>
+
+      <!-- 1. VIDEO DARSHAN THEATRE -->
+      <div class="space-y-5">
+        <div class="flex items-center justify-between">
+          <h3 class="font-temple font-bold text-2xl sm:text-3xl t-fg">Sacred Video Darshan &amp; Aarti Reels</h3>
+          <span class="font-mono-clock text-[11px] t-muted">Click any video to play inside Mandir Theatre</span>
+        </div>
+        <div id="video-gallery-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+
+      <!-- 2. TEMPLE ARTICLES & SACRED CHRONICLES -->
+      <div class="space-y-6 pt-6 t-border-t">
+        <div>
+          <p class="font-mono-clock text-[11px] uppercase tracking-[0.22em] t-saffron font-bold">Editorial Archive · Verified Trust Sources</p>
+          <h3 class="font-temple font-bold text-2xl sm:text-3xl t-fg mt-1">Articles &amp; Chronicles on Panjagutta Sai Baba Mandir</h3>
+        </div>
+        <div id="articles-grid" class="grid md:grid-cols-2 gap-6"></div>
+      </div>
+
+      <!-- 3. PHOTO GALLERY (CLICK-TO-ZOOM LIGHTBOX) -->
+      <div class="space-y-6 pt-6 t-border-t">
+        <div class="flex flex-wrap items-end justify-between gap-2">
+          <div>
+            <p class="font-mono-clock text-[11px] uppercase tracking-[0.22em] t-saffron font-bold">Visual Sanctuary &amp; Premsamaj Seva</p>
+            <h3 class="font-temple font-bold text-2xl sm:text-3xl t-fg mt-1">Photo Gallery</h3>
+          </div>
+          <span class="font-mono-clock text-[11px] t-muted">Click any photograph to inspect full-screen</span>
+        </div>
+        <div id="photo-gallery-grid" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4"></div>
+      </div>
     </div>
   </section>
 
@@ -593,12 +710,15 @@
           </div>
 
           <!-- Premsamaj Sister Hospital Callout -->
-          <div class="p-6 rounded-3xl bg-[#5C1722] text-[#FFFBF4] space-y-2.5">
-            <div class="font-mono-clock text-[10px] uppercase tracking-widest text-[#F2B950] font-bold">Sri Shirdi Sai Premsamaj Medical Wing</div>
+          <div class="p-6 rounded-3xl bg-[#5C1722] text-[#FFFBF4] space-y-3">
+            <div class="font-mono-clock text-[10px] uppercase tracking-widest text-[#F2B950] font-bold">Sri Shirdi Sai Premsamaj Medical Wing · &ldquo;Manavaseva is Madhavaseva&rdquo;</div>
             <h3 class="font-temple font-bold text-2xl">Panjagutta Sai Baba Specialty Hospital (Narsingi)</h3>
             <p class="text-xs sm:text-sm text-[#F7E8D8]/85 leading-relaxed">
-              350-bedded charitable hospital across 14.5 acres offering SIEMENS MRI, Philips CT, 14-unit Dialysis, 4 ICUs &amp; Modular OTs. Hospital Desk: <strong>040-35095444</strong>.
+              Serving <strong>250+ outpatients daily free of cost</strong> with 24+ years of uninterrupted charitable healthcare, now expanded into a 350-bedded specialty hospital across 14.5 acres (SIEMENS MRI, Philips CT, 14-unit Dialysis, 4 ICUs &amp; Modular OTs). Hospital Desk: <strong>040-35095444</strong>.
             </p>
+            <blockquote class="font-scripture italic text-base text-[#FDE6B8] border-l-2 border-[#F2B950] pl-3">
+              &ldquo;Healthcare is not a luxury; it's a right. Our mission is to serve with dignity, guided by Sai Baba's blessings and values.&rdquo; — <span class="not-italic font-mono-clock text-[11px] text-[#F2B950]">C. Basavayya, Secretary, Sri Shirdi Sai Premsamaj</span>
+            </blockquote>
           </div>
         </div>
 
@@ -760,6 +880,7 @@
           <li><button type="button" data-page="home" class="hover:text-white">Sanctum Home</button></li>
           <li><button type="button" data-page="aarti" class="hover:text-white">Daily Aarti Timings</button></li>
           <li><button type="button" data-page="sevas" class="hover:text-white">Sevas &amp; Poojas</button></li>
+          <li><button type="button" data-page="media" class="hover:text-white">Videos, Photos &amp; Articles</button></li>
           <li><button type="button" data-page="festivals" class="hover:text-white">Annual Festivals</button></li>
         </ul>
       </div>
@@ -830,12 +951,64 @@
       <button type="button" data-page="home" class="block font-temple font-bold text-2xl hover:text-[#F2B950]">01 · Sanctum</button>
       <button type="button" data-page="aarti" class="block font-temple font-bold text-2xl hover:text-[#F2B950]">02 · Aarti &amp; Timings</button>
       <button type="button" data-page="sevas" class="block font-temple font-bold text-2xl hover:text-[#F2B950]">03 · Sevas &amp; Poojas</button>
-      <button type="button" data-page="festivals" class="block font-temple font-bold text-2xl hover:text-[#F2B950]">04 · Festivals</button>
-      <button type="button" data-page="annadanam" class="block font-temple font-bold text-2xl text-[#F2B950]">05 · Annadanam &amp; Charity</button>
-      <button type="button" data-page="heritage" class="block font-temple font-bold text-2xl hover:text-[#F2B950]">06 · Heritage</button>
-      <button type="button" data-page="visit" class="block font-temple font-bold text-2xl hover:text-[#F2B950]">07 · Visit &amp; Map</button>
+      <button type="button" data-page="media" class="block font-temple font-bold text-2xl hover:text-[#F2B950]">04 · Media &amp; Articles</button>
+      <button type="button" data-page="festivals" class="block font-temple font-bold text-2xl hover:text-[#F2B950]">05 · Festivals</button>
+      <button type="button" data-page="annadanam" class="block font-temple font-bold text-2xl text-[#F2B950]">06 · Annadanam &amp; Charity</button>
+      <button type="button" data-page="heritage" class="block font-temple font-bold text-2xl hover:text-[#F2B950]">07 · Heritage</button>
+      <button type="button" data-page="visit" class="block font-temple font-bold text-2xl hover:text-[#F2B950]">08 · Visit &amp; Map</button>
     </nav>
     <p class="font-mono-clock text-xs text-[#F7E8D8]/70">Dwarakapuri, Punjagutta · 040-6666 3138</p>
+  </div>
+
+  <!-- ========================================================================
+       VIDEO DARSHAN THEATRE MODAL, PHOTO LIGHTBOX & ARTICLE READER MODAL
+       ======================================================================== -->
+  <div id="video-modal" class="modal-layer bg-black/85 backdrop-blur-md flex items-center justify-center p-4">
+    <div class="w-full max-w-4xl rounded-3xl bg-[#13090C] border border-[#F2B950]/35 shadow-2xl overflow-hidden">
+      <div class="px-5 py-4 flex items-center justify-between gap-4 border-b border-white/10 text-white">
+        <div class="min-w-0">
+          <span class="font-mono-clock text-[10px] uppercase tracking-widest text-[#F2B950] font-bold">Mandir Video Theatre</span>
+          <h3 id="vm-title" class="font-temple font-bold text-base sm:text-lg truncate">Sacred Darshan Video</h3>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <a id="vm-yt-link" href="#" target="_blank" rel="noopener noreferrer" class="px-3.5 py-1.5 rounded-full bg-red-600 text-white text-[11px] font-bold hover:bg-red-700">Open on YouTube &nearr;</a>
+          <button id="btn-close-video" type="button" class="w-9 h-9 rounded-full border border-white/25 text-white font-bold">&times;</button>
+        </div>
+      </div>
+      <div class="aspect-video w-full bg-black">
+        <iframe id="vm-iframe" title="Panjagutta Sai Baba Temple Video" class="w-full h-full" src="" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <div id="photo-modal" class="modal-layer bg-black/90 backdrop-blur-md flex items-center justify-center p-4">
+    <div class="w-full max-w-3xl rounded-3xl bg-[#13090C] border border-[#F2B950]/30 overflow-hidden shadow-2xl">
+      <div class="relative">
+        <img id="pm-img" src="" alt="" class="w-full max-h-[72vh] object-contain bg-black" />
+        <button id="btn-close-photo" type="button" class="absolute top-3 right-3 w-10 h-10 rounded-full bg-black/75 text-white border border-white/25 font-bold">&times;</button>
+      </div>
+      <div class="p-5 text-white space-y-1">
+        <div id="pm-tag" class="font-mono-clock text-[10px] uppercase tracking-widest text-[#F2B950] font-bold"></div>
+        <h3 id="pm-title" class="font-temple font-bold text-xl"></h3>
+        <p id="pm-caption" class="text-xs text-[#F7E8D8]/80"></p>
+      </div>
+    </div>
+  </div>
+
+  <div id="article-modal" class="modal-layer bg-black/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="w-full max-w-2xl max-h-[88vh] overflow-y-auto rounded-[2rem] t-card t-border shadow-2xl p-6 sm:p-8 space-y-5">
+      <div class="flex items-start justify-between gap-4 pb-4 t-border-b">
+        <div>
+          <span id="am-meta" class="font-mono-clock text-[10px] uppercase tracking-widest t-saffron font-bold">TEMPLE CHRONICLE</span>
+          <h3 id="am-title" class="font-temple font-bold text-2xl sm:text-3xl t-fg mt-1 leading-snug"></h3>
+        </div>
+        <button id="btn-close-article" type="button" class="w-9 h-9 rounded-full t-border t-soft t-fg font-bold shrink-0">&times;</button>
+      </div>
+      <img id="am-img" src="" alt="" class="w-full aspect-video object-cover rounded-2xl t-border" />
+      <div id="am-body" class="space-y-4 text-sm sm:text-base t-muted leading-relaxed"></div>
+      <div id="am-source" class="pt-4 t-border-t font-mono-clock text-[11px] t-muted"></div>
+    </div>
   </div>
 
   <!-- ========================================================================
@@ -1188,10 +1361,250 @@
         e.currentTarget.reset();
       });
 
+      /* 8. REAL YOUTUBE VIDEOS, PHOTO LIGHTBOX & TEMPLE ARTICLES ARCHIVE */
+      const templeVideos = [
+        {
+          id: 'cYVSFi5SYww', cat: 'Feature', channel: 'Bhakthi TV', date: 'Jul 2026', views: '16K+ Views',
+          title: 'Guru Purnima Special | Sai Baba Abhishekam, Aarti & Divine Darshan',
+          desc: 'Special television coverage of Guru Purnima Abhishekam, floral alankaram, and Aarti at Panjagutta Sai Baba Temple.'
+        },
+        {
+          id: 'I9Kmu_7jvqw', cat: 'Feature', channel: 'SumanTV Spiritual', date: 'Jun 2024', views: 'Devalayam Feature',
+          title: 'History of Shirdi Sai Baba Temple at Dwarakapuri Colony, Panjagutta',
+          desc: 'Documentary episode tracing the sacred origins, architecture, and spiritual prominence of the Dwarakapuri Sai Baba Mandir.'
+        },
+        {
+          id: 'i2Sdxn3Pztw', cat: 'Feature', channel: 'Devotional Vlog', date: 'Dec 2025', views: 'Complete Guide',
+          title: 'Panjagutta Sai Baba Temple — Shirdi-Style Sevas & 40-Year Legacy',
+          desc: 'Complete walkthrough of the temple premises, Shirdi-tradition rituals, timings, and nearby Punjagutta Metro access.'
+        },
+        {
+          id: '1Hd6OTUh0UY', cat: 'Aarti', channel: 'PANJAGUTTA SAI BABA TEMPLE', date: 'Apr 2026', views: '1.1K+ Views',
+          title: 'Panjagutta Sai Baba Temple Night Aarti (Sanctum Darshan)',
+          desc: 'Official sanctum recording of the evening/night Aarti inside the main Panjagutta Sai Baba mandapam.'
+        },
+        {
+          id: 'spMtVOaYJ_U', cat: 'Aarti', channel: 'PANJAGUTTA SAI BABA TEMPLE', date: 'Apr 2026', views: '1.5K+ Views',
+          title: 'Evening Deeparadhana & Night Aarti Glimpse',
+          desc: 'Devotional Aarti lamps and chants captured directly from the temple sanctum.'
+        },
+        {
+          id: 'heQiw_jGXIE', cat: 'Aarti', channel: 'SGK Niketan', date: 'Jan 2026', views: 'New Year Darshan',
+          title: 'Sai Baba Temple Panjagutta — New Year Divine Darshan',
+          desc: 'Festive floral decoration and serene morning darshan of Sri Shirdi Sai Baba in Punjagutta.'
+        },
+        {
+          id: 'Wjjuddgr28Q', cat: 'Aarti', channel: 'PANJAGUTTA SAI BABA TEMPLE', date: 'Sep 2024', views: '1.3K+ Views',
+          title: 'Panjagutta Sai Baba Temple Shej Aarti',
+          desc: 'Peaceful night Shej Aarti closing prayers before the sanctum rests for the evening.'
+        }
+      ];
+
+      const templePhotos = [
+        { tag: 'GURU PURNIMA · BHAKTHI TV', title: 'Sri Sai Baba Abhishekam & Alankaram', caption: 'Festive Guru Purnima Abhishekam and floral decoration inside Panjagutta Sai Baba Mandir.', img: 'https://img.youtube.com/vi/cYVSFi5SYww/hqdefault.jpg' },
+        { tag: 'SANCTUM DARSHAN', title: 'Evening & Night Aarti Sanctum', caption: 'Warm brass lamps glowing during nightly Aarti at Dwarakapuri Colony, Punjagutta.', img: 'https://img.youtube.com/vi/1Hd6OTUh0UY/hqdefault.jpg' },
+        { tag: 'TEMPLE HERITAGE', title: 'Dwarakapuri Colony Mandir', caption: 'Featured in SumanTV Devalayam — four decades of Shirdi-style worship in central Hyderabad.', img: 'https://img.youtube.com/vi/I9Kmu_7jvqw/hqdefault.jpg' },
+        { tag: 'FESTIVE DARSHAN', title: 'New Year Morning Darshan', caption: 'Devotees gathering for early morning blessings and Udi prasad in Punjagutta.', img: 'https://img.youtube.com/vi/heQiw_jGXIE/hqdefault.jpg' },
+        { tag: 'PREMSAMAJ SEVA · NARSINGI', title: '350-Bed Charitable Specialty Hospital', caption: 'Sri Shirdi Sai Premsamaj hospital campus spread across 2,30,000 sq. ft. on 14.5 own acres.', img: 'https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1418,h=640,fit=crop/mp8qkPLD0qhGZEW5/image1-AVL1kB75qRtoxrj7.jpg' },
+        { tag: 'PREMSAMAJ CAMPUS', title: 'Sri Shirdi Sai Premsamaj Entrance', caption: 'Charitable medical campus serving 250+ outpatients daily free of cost.', img: 'https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=800,h=480,fit=crop/mp8qkPLD0qhGZEW5/board-correction-dWxBk9vv3ncQMbM1.jpg' },
+        { tag: 'PREMSAMAJ INFRASTRUCTURE', title: 'Specialty Care Wings', caption: 'Equipped with SIEMENS MRI, Philips CT, 14-unit Dialysis, 4 ICUs & Modular OTs.', img: 'https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=984,h=795,fit=crop/mp8qkPLD0qhGZEW5/image-4-ALp7kLegGjIlr7OB.jpg' },
+        { tag: 'COMPASSIONATE CARE', title: 'Healing Hands of Premsamaj', caption: 'Guided by the motto "Manavaseva is Madhavaseva" — serving the needy with dignity.', img: 'https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1282,h=1328,fit=crop/mp8qkPLD0qhGZEW5/novantjpg-012-mnlqNeRxvlu4nZJ9.jpg' }
+      ];
+
+      const templeArticles = {
+        manavaseva: {
+          meta: 'CHARITABLE LEGACY · SRI SHIRDI SAI PREMSAMAJ',
+          title: 'Manavaseva is Madhavaseva: How Panjagutta Sai Baba Trust Serves 250+ Free Outpatients Daily',
+          img: 'https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1418,h=640,fit=crop/mp8qkPLD0qhGZEW5/image1-AVL1kB75qRtoxrj7.jpg',
+          summary: 'From a humble charitable clinic at Panjagutta to a 350-bedded specialty hospital on 14.5 acres in Narsingi, explore 24+ years of uninterrupted medical seva.',
+          source: 'Source: Sri Shirdi Sai Premsamaj Official Records & Community Chronicles (2025–2026)',
+          paragraphs: [
+            'Guided by the timeless adage "Manavaseva is Madhavaseva" (Service to humanity is service to God), Sri Shirdi Sai Premsamaj — the registered charitable society managing the Panjagutta Sai Baba Temple — has transformed devotion into tangible healthcare relief for Hyderabad.',
+            'For over 24 years of uninterrupted charitable service, the Trust has offered free outpatient consultations to around 250+ patients every single day, supported by 30+ dedicated doctors, nurses, and technicians alongside minimal-cost radiology, pathology, and physiotherapy.',
+            'As Trust Secretary C. Basavayya affirms: "Healthcare is not a luxury; it is a right. Our mission is to serve with dignity, guided by Sai Baba’s blessings and values." Today, that mission stands tall as the 350-bedded Panjagutta Sai Baba Specialty Hospital across 2,30,000 sq. ft. on 14.5 own acres in Narsingi — complete with a SIEMENS MRI, Philips CT scan, 14-unit Dialysis wing, 4 ICUs, 4 operational OTs, and an upcoming Cardiac Cath Lab and Blood Bank.'
+          ]
+        },
+        shirdi_tradition: {
+          meta: 'TEMPLE HERITAGE · EST. 1986–87',
+          title: 'Shirdi in the Heart of Hyderabad: Four Decades of Panjagutta Sai Baba Mandir',
+          img: 'https://img.youtube.com/vi/I9Kmu_7jvqw/hqdefault.jpg',
+          summary: 'Tucked beside Model House Lane in Dwarakapuri Colony, this beloved Punjagutta shrine conducts every daily Aarti and seva in authentic Shirdi tradition.',
+          source: 'Source: SumanTV Spiritual (Devalayam) & Local Devotee Archives',
+          paragraphs: [
+            'Established in 1986–87 in Dwarakapuri Colony, Punjagutta, the Sri Shirdi Sai Baba Mandir was envisioned as a peaceful spiritual refuge where devotees in Hyderabad could experience the exact devotional rhythm of Shirdi without leaving the city.',
+            'All four daily Aartis — Kakad Aarti at 6:00 AM, Madhyan Aarti at 12:00 PM, Dhoop Aarti at 6:30 PM, and Shej Aarti at 8:30 PM — are performed strictly in accordance with Shirdi Samadhi Mandir traditions. Even amidst bustling Punjagutta, stepping past the temple gates envelops visitors in quiet chanting and the fragrance of sacred incense and Udi.',
+            'Rated 4.8 stars across 1,200+ Google devotee reviews, the temple is just a 440-metre walk from Punjagutta Metro Station (Red Line), welcoming office-goers, senior citizens, and families daily from 6:00 AM to 9:30 PM.'
+          ]
+        },
+        guru_purnima: {
+          meta: 'FESTIVAL CHRONICLE · BHAKTHI TV FEATURE',
+          title: 'Guru Purnima, Rama Navami & The Sacred Thursday Palki Seva at Dwarakapuri',
+          img: 'https://img.youtube.com/vi/cYVSFi5SYww/hqdefault.jpg',
+          summary: 'A closer look at the temple’s grand annual mahotsavs, Akhand Sai Satcharitra Parayana, and weekly Guruvar Palki processions.',
+          source: 'Source: Bhakthi TV Special Broadcast (July 2026) & Mandir Utsav Calendar',
+          paragraphs: [
+            'Every Thursday (Guruvar) evening after Dhoop Aarti, the courtyard of Panjagutta Sai Baba Temple comes alive with the rhythmic chimes of cymbals and devotional bhajans as volunteers carry Baba’s ceremonial Palki in procession.',
+            'During major festivals — Sri Rama Navami, Guru Purnima, and Vijayadashami (Sai Mahasamadhi Punyatithi) — the temple hosts multi-day celebrations featuring early morning Rudrabhishekam, Akhand Sai Satcharitra Parayana, and grand Nitya Annadanam serving freshly prepared Maha Prasad to thousands of devotees.',
+            'In July 2026, Bhakthi TV broadcast a special Guru Purnima feature from the Panjagutta sanctum, highlighting the temple’s serene Abhishekam rituals and disciplined, welcoming atmosphere.'
+          ]
+        },
+        healthcare_gap: {
+          meta: 'COMMUNITY IMPACT · JUNE 2025',
+          title: 'Bridging the Healthcare Gap in Hyderabad: From Temple Dispensary to Tertiary Care',
+          img: 'https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=800,h=480,fit=crop/mp8qkPLD0qhGZEW5/board-correction-dWxBk9vv3ncQMbM1.jpg',
+          summary: 'How devotee offerings at Panjagutta Sai Baba Temple directly sustain affordable trauma, dialysis, and diagnostic services across Greater Hyderabad.',
+          source: 'Source: Panjagutta Sai Baba Hospital Community Insights (June 2025)',
+          paragraphs: [
+            'In a rapidly growing metropolis where advanced diagnostics and renal care can quickly overwhelm working families, Sri Shirdi Sai Premsamaj has consistently stepped forward to bridge the affordability gap.',
+            'Devotee contributions toward Annadanam and charitable seva help sustain both the temple’s daily food offerings in Punjagutta and subsidized medical interventions at Narsingi — including 14 dedicated hemodialysis units, 24x7 emergency ambulance dispatch, and high-precision SIEMENS MRI and Philips CT diagnostics.',
+            'With solar-lit campus roads, a 13 Lakh litre RO & mineral water plant, and a 20,000 sq. ft. medical conference hall for community health camps, the Premsamaj ecosystem stands as a living monument to Baba’s core message of Shraddha (Faith), Saburi (Patience), and selfless service.'
+          ]
+        }
+      };
+
+      // Video Modal Controls
+      const videoModal = document.getElementById('video-modal');
+      const vmIframe = document.getElementById('vm-iframe');
+      const vmTitle = document.getElementById('vm-title');
+      const vmYtLink = document.getElementById('vm-yt-link');
+
+      function openVideoModal(vidId, title) {
+        if (!videoModal || !vmIframe) return;
+        if (vmTitle) vmTitle.textContent = title || 'Panjagutta Sai Baba Temple Darshan';
+        if (vmYtLink) vmYtLink.href = `https://www.youtube.com/watch?v=${vidId}`;
+        vmIframe.src = `https://www.youtube-nocookie.com/embed/${vidId}?autoplay=1&rel=0`;
+        videoModal.classList.add('is-open');
+      }
+      function closeVideoModal() {
+        videoModal?.classList.remove('is-open');
+        if (vmIframe) vmIframe.src = '';
+      }
+      document.getElementById('btn-close-video')?.addEventListener('click', closeVideoModal);
+      videoModal?.addEventListener('click', (e) => { if (e.target === videoModal) closeVideoModal(); });
+
+      // Photo Lightbox Controls
+      const photoModal = document.getElementById('photo-modal');
+      function openPhotoModal(p) {
+        if (!photoModal || !p) return;
+        document.getElementById('pm-img').src = p.img;
+        document.getElementById('pm-tag').textContent = p.tag;
+        document.getElementById('pm-title').textContent = p.title;
+        document.getElementById('pm-caption').textContent = p.caption;
+        photoModal.classList.add('is-open');
+      }
+      document.getElementById('btn-close-photo')?.addEventListener('click', () => photoModal?.classList.remove('is-open'));
+      photoModal?.addEventListener('click', (e) => { if (e.target === photoModal) photoModal.classList.remove('is-open'); });
+
+      // Article Reader Modal Controls
+      const articleModal = document.getElementById('article-modal');
+      function openArticleModal(key) {
+        const a = templeArticles[key];
+        if (!articleModal || !a) return;
+        document.getElementById('am-meta').textContent = a.meta;
+        document.getElementById('am-title').textContent = a.title;
+        document.getElementById('am-img').src = a.img;
+        document.getElementById('am-body').innerHTML = a.paragraphs.map((p) => `<p>${p}</p>`).join('');
+        document.getElementById('am-source').textContent = a.source;
+        articleModal.classList.add('is-open');
+      }
+      document.getElementById('btn-close-article')?.addEventListener('click', () => articleModal?.classList.remove('is-open'));
+      articleModal?.addEventListener('click', (e) => { if (e.target === articleModal) articleModal.classList.remove('is-open'); });
+
+      // Render Media Page Grids
+      const videoGrid = document.getElementById('video-gallery-grid');
+      function renderVideos(cat) {
+        const list = cat === 'All' ? templeVideos : templeVideos.filter((v) => v.cat === cat);
+        if (!videoGrid) return;
+        videoGrid.innerHTML = list.map((v) => `
+          <article data-play-vid="${v.id}" data-vid-title="${v.title.replace(/"/g, '&quot;')}"
+                   class="play-video-card hover-elevate cursor-pointer rounded-3xl overflow-hidden t-card t-border group flex flex-col justify-between">
+            <div class="relative overflow-hidden bg-[#13090C]">
+              <img src="https://img.youtube.com/vi/${v.id}/hqdefault.jpg" alt="${v.title}" loading="lazy"
+                   class="w-full aspect-video object-cover transition duration-500 group-hover:scale-105 opacity-90" />
+              <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent flex items-center justify-center">
+                <span class="w-12 h-12 rounded-full bg-[#F2B950] text-[#13090C] flex items-center justify-center text-lg shadow-xl transition-transform group-hover:scale-110">&#9654;</span>
+              </div>
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-black/75 text-[#F2B950] font-mono-clock text-[9.5px] font-bold">${v.channel}</span>
+              <span class="absolute bottom-2.5 right-3 px-2 py-0.5 rounded bg-black/75 text-white font-mono-clock text-[9.5px]">${v.date} · ${v.views}</span>
+            </div>
+            <div class="p-5 space-y-1.5">
+              <h4 class="font-temple font-bold text-base sm:text-lg t-fg leading-snug">${v.title}</h4>
+              <p class="text-xs t-muted leading-relaxed">${v.desc}</p>
+            </div>
+          </article>
+        `).join('');
+        bindMediaTriggers();
+      }
+
+      document.querySelectorAll('.vid-filter-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.vid-filter-btn').forEach((b) => {
+            b.className = b === btn
+              ? 'vid-filter-btn px-3.5 py-1.5 rounded-full bg-[#5C1722] text-white'
+              : 'vid-filter-btn px-3.5 py-1.5 rounded-full t-muted hover:t-fg';
+          });
+          renderVideos(btn.getAttribute('data-vcat') || 'All');
+        });
+      });
+
+      const articlesGrid = document.getElementById('articles-grid');
+      if (articlesGrid) {
+        articlesGrid.innerHTML = Object.entries(templeArticles).map(([key, a]) => `
+          <article data-read-article="${key}" class="read-article-card hover-elevate cursor-pointer rounded-3xl overflow-hidden t-card t-border flex flex-col sm:flex-row group">
+            <img src="${a.img}" alt="${a.title}" loading="lazy" class="w-full sm:w-44 h-44 sm:h-auto object-cover shrink-0 transition duration-500 group-hover:scale-105" />
+            <div class="p-5 flex flex-col justify-between gap-2">
+              <div>
+                <div class="font-mono-clock text-[9.5px] uppercase tracking-wider t-saffron font-bold">${a.meta}</div>
+                <h4 class="font-temple font-bold text-lg t-fg mt-1 leading-snug">${a.title}</h4>
+                <p class="text-xs t-muted mt-1.5 leading-relaxed">${a.summary}</p>
+              </div>
+              <span class="text-xs font-bold t-maroon pt-1">Read Full Article &rarr;</span>
+            </div>
+          </article>
+        `).join('');
+      }
+
+      const photoGrid = document.getElementById('photo-gallery-grid');
+      if (photoGrid) {
+        photoGrid.innerHTML = templePhotos.map((p, idx) => `
+          <figure data-photo-idx="${idx}" class="photo-tile hover-elevate cursor-pointer rounded-2xl overflow-hidden t-card t-border group">
+            <div class="relative overflow-hidden bg-[#13090C]">
+              <img src="${p.img}" alt="${p.title}" loading="lazy" class="w-full aspect-[4/3] object-cover transition duration-500 group-hover:scale-105" />
+              <span class="absolute top-2.5 left-2.5 px-2 py-0.5 rounded-full bg-black/70 text-[#F2B950] font-mono-clock text-[9px] font-bold">${p.tag}</span>
+            </div>
+            <figcaption class="p-3.5">
+              <div class="font-temple font-bold text-sm t-fg truncate">${p.title}</div>
+              <div class="text-[11px] t-muted truncate mt-0.5">${p.caption}</div>
+            </figcaption>
+          </figure>
+        `).join('');
+        photoGrid.querySelectorAll('.photo-tile').forEach((tile) => {
+          tile.addEventListener('click', () => openPhotoModal(templePhotos[Number(tile.getAttribute('data-photo-idx'))]));
+        });
+      }
+
+      function bindMediaTriggers() {
+        document.querySelectorAll('.play-video-card').forEach((card) => {
+          if (card.dataset.vbound) return;
+          card.dataset.vbound = '1';
+          card.addEventListener('click', () => openVideoModal(card.getAttribute('data-play-vid'), card.getAttribute('data-vid-title')));
+        });
+        document.querySelectorAll('.read-article-card').forEach((card) => {
+          if (card.dataset.abound) return;
+          card.dataset.abound = '1';
+          card.addEventListener('click', () => openArticleModal(card.getAttribute('data-read-article')));
+        });
+      }
+      renderVideos('All');
+      bindMediaTriggers();
+
       window.addEventListener('keydown', (e) => {
         if (e.key === 'Escape') {
           sevaModal?.classList.remove('is-open');
           mobileMenu?.classList.remove('is-open');
+          closeVideoModal();
+          photoModal?.classList.remove('is-open');
+          articleModal?.classList.remove('is-open');
         }
       });
       window.addEventListener('resize', () => movePill(document.querySelector('#primary-nav .nav-tab.is-active')));
